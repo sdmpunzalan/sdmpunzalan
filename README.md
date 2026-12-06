@@ -15,11 +15,13 @@ I designed, built, and published the Tableau dashboard for a team BI project usi
 
 [Tableau dashboard](https://public.tableau.com/app/profile/sam.punzalan/viz/shared/H89RNC3HN) · [Team repository](https://github.com/bckenz-ai/adventureworks-bi-2026) · [My role](https://github.com/bckenz-ai/adventureworks-bi-2026/blob/main/docs/contribution-statements.md)
 
-### Philippine Forex Dashboard · Data pipeline
+### Philippine Forex Dashboard · Data quality and forecasting
 
-I contributed to the team's Python pipeline for combining USD/PHP exchange rates with economic indicators. I added logging to help diagnose Google Sheets updates and revised the GitHub Actions dependencies and API key validation.
+I upgraded the team's Python pipeline for combining USD/PHP exchange rates with economic indicators. I added checks that reject invalid or duplicate dates and prevent refreshes from dropping previously published dates. I also fixed Google Sheets uploads to use the latest published FX date and handle missing values, and repaired the BSP reserves parser.
 
-[Team repository](https://github.com/Forex-DataViz/forex-dashboard) · [My commits](https://github.com/Forex-DataViz/forex-dashboard/commits/main/?author=sdmpunzalan)
+I reorganized the shared pipeline code into a Python package and revised the monthly forecast evaluation to account for incomplete months and backtest by forecast horizon.
+
+[Team repository](https://github.com/Forex-DataViz/forex-dashboard) · [Data refresh and forecast changes](https://github.com/Forex-DataViz/forex-dashboard/pull/3) · [My commits](https://github.com/Forex-DataViz/forex-dashboard/commits/main/?author=sdmpunzalan)
 
 ### BluePlate · Campus delivery feedback prototype
 
