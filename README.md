@@ -23,17 +23,15 @@ I reorganized the shared pipeline code into a Python package and revised the mon
 
 [Team repository](https://github.com/Forex-DataViz/forex-dashboard) · [Data refresh and forecast changes](https://github.com/Forex-DataViz/forex-dashboard/pull/3) · [My commits](https://github.com/Forex-DataViz/forex-dashboard/commits/main/?author=sdmpunzalan)
 
-### BluePlate · Campus delivery feedback prototype
+### BluePlate · Campus Delivery Intelligence
 
-I built a browser-based prototype that connects campus delivery feedback to an operations dashboard.
+A team BI platform for studying food delivery around UST Manila. It combines a directory of 274 reviewed restaurants, modeled delivery estimates, and anonymous student reports.
 
-- Developed a guided feedback form with restaurant search, ratings, and structured reporting for pickup and order issues.
-- Built an operations dashboard with date filters, delivery trends, zone-level risk, and restaurant ratings by cuisine.
-- Added an alert center, a manager follow-up log, and CSV exports for delivery reports and the restaurant directory.
+- Contributed to the responsive BI dashboard and student reporting portal, including support for unlisted restaurants and a review workflow before they enter restaurant-level analytics.
+- Helped preserve restaurant identities and review status during OpenStreetMap data refreshes.
+- Contributed to the Flask release that brought the restaurant warehouse, dashboard, and reporting portal together.
 
-The demo runs in the browser with sample data and locally stored submissions.
-
-[BluePlate demo repository](https://github.com/sdmpunzalan/blueplate-demo)
+[Team repository](https://github.com/KaneD29/G3-BluePlate-Delivery-Intelligence) · [My commits](https://github.com/KaneD29/G3-BluePlate-Delivery-Intelligence/commits/main/?author=sdmpunzalan)
 
 ## Tools I use
 
