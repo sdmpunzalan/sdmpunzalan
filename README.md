@@ -25,7 +25,13 @@ I reorganized the shared pipeline code into a Python package and revised the mon
 
 ### BluePlate · Campus delivery feedback prototype
 
-A browser-based frontend demo for collecting structured feedback about campus food deliveries, including pickup experiences and order issues. The prototype uses sample and browser-local reports.
+I built a browser-based prototype that connects campus delivery feedback to an operations dashboard.
+
+- Developed a guided feedback form with restaurant search, ratings, and structured reporting for pickup and order issues.
+- Built an operations dashboard with date filters, delivery trends, zone-level risk, and restaurant ratings by cuisine.
+- Added an alert center, a manager follow-up log, and CSV exports for delivery reports and the restaurant directory.
+
+The demo runs in the browser with sample data and locally stored submissions.
 
 [BluePlate demo repository](https://github.com/sdmpunzalan/blueplate-demo)
 
